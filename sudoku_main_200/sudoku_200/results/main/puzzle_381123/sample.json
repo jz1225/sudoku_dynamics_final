@@ -1,0 +1,12 @@
+{
+  "puzzle_id": 381123,
+  "cohort": "main",
+  "run_seed": 20261207,
+  "seed": 20261020,
+  "steps": 100,
+  "fp_thresh": 0.02,
+  "dataset": "sapientinc/sudoku-extreme",
+  "revision": "693d945f9744c02484e2f2971f1654fb34866ff9",
+  "pilot_count": 20,
+  "main_count": 200
+}

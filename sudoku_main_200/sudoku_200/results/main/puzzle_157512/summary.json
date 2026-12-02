@@ -1,0 +1,19 @@
+{
+  "iterations": 100,
+  "fp_thresh": 0.02,
+  "first_valid_iteration": 50,
+  "first_residual_crossing": 62,
+  "first_small_stepsize_stop": null,
+  "first_wrapper_stop": 62,
+  "first_sustained_valid_through_budget": 50,
+  "validity_loss_iterations": [],
+  "final_valid": true,
+  "final_residual": 0.0006259104120545089,
+  "baseline_prefix_check": "passed: all grids and map residuals through ordinary stop",
+  "recorded_states": "H_0 in initial_optimizer_state; H_1..H_N in optimizer_states",
+  "trajectory_elapsed_seconds": 1.4314016648568213,
+  "ordinary_stop_reasons": [
+    "residual_below_threshold"
+  ],
+  "valid_at_ordinary_stop": true
+}

@@ -1,0 +1,18 @@
+{
+  "seeds": [
+    123,
+    456
+  ],
+  "directions": 5,
+  "window": 5,
+  "weights_sha256": "41a791e8bd70b929e5eb80a8d4f11e4bc7b7be2c7d2f2c862aa93a76c7bc59ab",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "device": "NVIDIA GeForce RTX 3080 Laptop GPU",
+  "interpretation": "Local directional-summary stability only; not operator-norm convergence or population prediction robustness.",
+  "trajectory_origin": "Regenerated from the original eight boards and manifest seeds in a separate run",
+  "source_commit": "8ebe9a47555a7901736a5390b17ab4a50d9bdd5b",
+  "loopscape_commit": "16b52aa",
+  "original_trajectory_reproduced": false,
+  "qualification": "All local window replay checks passed. Regenerated trajectories differ from the original run. This is a direction-seed check on regenerated states; exact original-state verification remains pending."
+}

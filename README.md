@@ -2,7 +2,7 @@
 
 We study how a pretrained Sudoku solver's hidden states evolve, and whether five-update sensitivity helps predict an upcoming solution beyond trajectory and output diagnostics. The main experiment uses one FPRM checkpoint, 200 puzzles, and 100 updates per puzzle, with no retraining.
 
-The repository includes the analysis code, notebooks, saved measurements, and plotting scripts. Earlier exploratory work is in `first_experiment/`.
+The repository includes the analysis code, notebooks, saved measurements, and plotting scripts. Earlier exploratory work is in `first_experiment/`. Per-puzzle diagnostic images can be rebuilt from the saved metrics with `plot_trajectory` in `sudoku_main_200/sudoku_trajectory.py`.
 
 ## Getting started
 

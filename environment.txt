@@ -1,0 +1,11 @@
+# Python 3.13; Linux or Windows. CUDA is needed only for GPU experiments.
+--extra-index-url https://download.pytorch.org/whl/cu128
+numpy==2.5.5
+pandas==3.1.1
+matplotlib==3.11.2
+scikit-learn==1.9.1
+scipy==1.18.1
+torch==2.11.0+cu128
+loopscape @ git+https://github.com/GilpinLab/loopscape.git@16b52aa1e9382f8cdd7af45a1ba7eb1efa755b3d
+huggingface-hub==1.33.0
+jupyterlab==4.6.6
